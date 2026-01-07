@@ -1,0 +1,18 @@
+LINKS FROM GITHUB (Highly Stable)
+
+OPTION 1: JAVA (JDK 17)
+-----------------------
+Direct GitHub Release Link:
+https://github.com/adoptium/temurin17-binaries/releases/download/jdk-17.0.9%2B9/OpenJDK17U-jdk_x64_windows_hotspot_17.0.9_9.zip
+
+(This file is hosted on GitHub. It is "OpenJDK17U-jdk_x64_windows_hotspot_17.0.9_9.zip")
+
+OPTION 2: MAVEN (3.9.6)
+-----------------------
+Direct Archive Link:
+https://archive.apache.org/dist/maven/maven-3/3.9.6/binaries/apache-maven-3.9.6-bin.zip
+
+SUMMARY:
+1. Download both files.
+2. Place them in the "manual_install" folder.
+3. Run "run_app.bat".

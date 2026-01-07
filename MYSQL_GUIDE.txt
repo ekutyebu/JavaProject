@@ -1,0 +1,27 @@
+HOW TO GET MYSQL RUNNING
+==========================
+
+Since I cannot install MySQL for you (it requires Admin rights and a large installer), you need to do one of the following:
+
+OPTION A: Install XAMPP (Easiest)
+---------------------------------
+1. Download XAMPP from: https://www.apachefriends.org/download.html
+2. Install it.
+3. Open "XAMPP Control Panel".
+4. Click "Start" next to MySQL.
+5. That's it! Now run "setup_db.bat".
+
+OPTION B: Install MySQL Community Server (Official)
+---------------------------------------------------
+1. Download here: https://dev.mysql.com/downloads/installer/
+2. Run the installer.
+3. Select "Server Only" or "Developer Default".
+4. Follow the steps. REMEMBER THE PASSWORD YOU SET!
+5. Once installed, it runs automatically.
+
+ONCE MYSQL IS RUNNING:
+----------------------
+1. Double-click "setup_db.bat" in this folder.
+2. Enter the password you chose (or leave blank for XAMPP).
+3. It will create the database.
+4. Then run "run_app.bat".

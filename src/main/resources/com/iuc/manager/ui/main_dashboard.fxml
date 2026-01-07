@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.SplitPane?>
+<?import javafx.scene.layout.BorderPane?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.text.Font?>
+
+<BorderPane prefHeight="600.0" prefWidth="900.0" xmlns="http://javafx.com/javafx/20.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.iuc.manager.ui.MainDashboardController">
+   <left>
+      <VBox prefHeight="200.0" prefWidth="200.0" spacing="10.0" style="-fx-background-color: #f0f0f0;" BorderPane.alignment="CENTER">
+         <children>
+            <Label fx:id="welcomeLabel" text="Welcome, User" wrapText="true">
+               <font>
+                  <Font name="System Bold" size="14.0" />
+               </font>
+            </Label>
+            <Label fx:id="roleLabel" text="Role: USER" textFill="#666666" />
+            <Button maxWidth="1.7976931348623157E308" mnemonicParsing="false" onAction="#handleHome" text="Dashboard" />
+            <Button fx:id="studentRegistryButton" maxWidth="1.7976931348623157E308" mnemonicParsing="false" onAction="#handleStudents" text="Student Registry" managed="false" visible="false"/>
+            <Button fx:id="staffRegistryButton" maxWidth="1.7976931348623157E308" mnemonicParsing="false" onAction="#handleStaff" text="Staff Registry" managed="false" visible="false"/>
+            <Button fx:id="adminButton" maxWidth="1.7976931348623157E308" mnemonicParsing="false" onAction="#handleAdmin" text="Admin Panel" managed="false" visible="false"/>
+            <Button fx:id="academicsButton" maxWidth="1.7976931348623157E308" mnemonicParsing="false" onAction="#handleAcademics" text="Academics" />
+            <Button fx:id="courseManagementButton" maxWidth="1.7976931348623157E308" mnemonicParsing="false" onAction="#handleCourseManagement" text="Course Management" managed="false" visible="false"/>
+            <Button fx:id="assignmentsButton" maxWidth="1.7976931348623157E308" mnemonicParsing="false" onAction="#handleAssignments" text="Assignments" />
+            <Button fx:id="newsButton" maxWidth="1.7976931348623157E308" mnemonicParsing="false" onAction="#handleNews" text="Campus News" />
+            <Button fx:id="financeButton" maxWidth="1.7976931348623157E308" mnemonicParsing="false" onAction="#handleFinance" text="My Earnings" managed="false" visible="false"/>
+            <VBox alignment="BOTTOM_LEFT" VBox.vgrow="ALWAYS">
+               <children>
+                  <Label text="Biometric Status:" />
+                  <Label fx:id="biometricStatusLabel" text="Disconnected" textFill="RED" />
+                  <Button fx:id="checkInButton" mnemonicParsing="false" onAction="#handleCheckIn" text="Check In/Out" />
+                  <Button maxWidth="1.7976931348623157E308" mnemonicParsing="false" onAction="#handleLogout" text="Logout">
+                     <VBox.margin>
+                        <Insets top="20.0" />
+                     </VBox.margin>
+                  </Button>
+               </children>
+            </VBox>
+         </children>
+         <padding>
+            <Insets bottom="10.0" left="10.0" right="10.0" top="10.0" />
+         </padding>
+      </VBox>
+   </left>
+   <center>
+      <javafx.scene.control.ScrollPane fitToWidth="true" BorderPane.alignment="CENTER" hbarPolicy="NEVER">
+         <content>
+            <VBox fx:id="contentArea" prefWidth="700.0" spacing="10.0" style="-fx-background-color: white;">
+               <padding>
+                  <Insets bottom="20.0" left="20.0" right="20.0" top="20.0" />
+               </padding>
+               <children>
+                  <Label text="Dashboard Overview">
+                     <font>
+                        <Font size="18.0" />
+                     </font>
+                  </Label>
+                   <Label text="Select an item from the menu to view details." />
+               </children>
+            </VBox>
+         </content>
+      </javafx.scene.control.ScrollPane>
+   </center>
+</BorderPane>
